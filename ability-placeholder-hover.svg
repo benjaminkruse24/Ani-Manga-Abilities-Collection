@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" role="img" aria-labelledby="title description">
+  <title id="title">Alternate artwork placeholder</title>
+  <desc id="description">Abstract alternate black and white artwork for hover previews.</desc>
+  <rect width="1200" height="900" fill="#111"/>
+  <circle cx="600" cy="410" r="250" fill="none" stroke="#fff" stroke-width="16"/>
+  <circle cx="600" cy="410" r="170" fill="none" stroke="#fff" stroke-width="8" stroke-dasharray="14 22"/>
+  <path d="M600 90v640M280 410h640M374 184l452 452M826 184 374 636" fill="none" stroke="#fff" stroke-width="10"/>
+  <path d="M0 760h1200v140H0Z" fill="#fff"/>
+  <text x="600" y="845" fill="#111" font-family="Arial, sans-serif" font-size="44" font-weight="400" text-anchor="middle">ALTERNATE ART PLACEHOLDER</text>
+</svg>
